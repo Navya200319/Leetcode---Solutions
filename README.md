@@ -47,7 +47,7 @@ I will continuously update this repository as I solve more problems on LeetCode.
 ## 🔗 Connect With Me
 
 - GitHub: [Navya200319](https://github.com/Navya200319)
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/navya-koppisetti-bba745422/)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/navya-koppisetti-034a03339/)
 
 ---
 
